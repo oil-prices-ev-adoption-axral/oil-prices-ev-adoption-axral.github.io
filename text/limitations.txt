@@ -1,0 +1,77 @@
+<!-- version ea87bb61. Please keep this line. 请保留这一行。 -->
+
+# Limitations (Siyan)
+
+Change the words under a label. Keep the lines that start with ###. 只改标签下面的文字，不要改 ### 开头的行。
+
+### limitations-01
+Limitations
+
+### limitations-02
+This project examines how electric vehicle (EV) adoption is associated with gasoline prices, electricity prices, income, public charging and location. It does not establish causation. The limitations below follow the order of our research: the data available, the methods applied, and the remaining problem of endogeneity.
+
+### limitations-03
+Data Limitations
+
+### limitations-04
+Public charging data cover only one point in time.
+
+### limitations-05
+Public charging ports were recorded in November 2026, while EV shares cover 2018 to 2024. We therefore cannot observe how charging networks and EV adoption grew together, and charging enters the regression only as a fixed high or low category. The data also count only public chargers. Private chargers, including those installed at home, are not included, so access to charging may be understated.
+
+### limitations-06
+EV share responds slowly to gasoline prices.
+
+### limitations-07
+It includes all registered vehicles, most of which were bought in earlier years. A rise in gasoline prices can influence only current buyers, so the overall share changes little within a year. As the regression compares gasoline price change and EV share in the same year, it may miss delayed responses.
+
+### limitations-08
+Gasoline price data lack short-term and local detail.
+
+### limitations-09
+Annual averages hide fluctuations within the year. In addition, the source uses state-level survey data for only nine states and assigns the others the growth rate of their wider petroleum district ([US Energy Information Administration, 2026a](https://www.eia.gov/state/seds/sep_fuel/notes/pr_petrol.pdf)). Many states therefore share the same price changes, which leaves little local variation to analyse.
+
+### limitations-10
+State averages hide local differences.
+
+### limitations-11
+States with higher incomes have higher EV shares, but this does not show that richer households are the ones buying EVs. Drawing that conclusion would be an ecological fallacy. Differences between urban and rural areas are also hidden.
+
+### limitations-12
+Methodological Limitations
+
+### limitations-13
+The gasoline price result is not robust.
+
+### limitations-14
+State and year fixed effects absorb about 98.3% of the variation in gasoline price changes, so the main coefficient relies on small differences between states. When states are compared only within the same Census region, it falls from 0.0077 to 0.0022 and is no longer significant (p = 0.36). Excluding the western states gives a similar result (0.0023, p = 0.30). The relationship may therefore reflect regional differences rather than a response to local prices.
+
+### limitations-15
+Neighbouring states are not independent.
+
+### limitations-16
+Adjacent states have similar EV shares (r = 0.614 in 2024), but our standard errors do not account for this and may be underestimated. The spatial analysis also cannot show why neighbours are similar: shared policies, shared markets and influence across borders are all possible.
+
+### limitations-17
+The K-means clusters involve judgement.
+
+### limitations-18
+Two clusters had a slightly higher silhouette score than three (0.460 against 0.453). We chose three because this separates the states with very high gasoline and electricity prices, which are central to our question. However, that cluster contains only Alaska, California and Hawaii, whose EV shares range from 0.48% to 3.41%, so its average is not representative.
+
+### limitations-19
+Endogeneity
+
+### limitations-20
+Reverse causality.
+
+### limitations-21
+More chargers may encourage EV purchases, but higher EV adoption also attracts new chargers. [Li et al. (2017)](https://doi.org/10.1086/689702) find effects in both directions across 353 US metropolitan areas. Our single snapshot of charging cannot separate the two.
+
+### limitations-22
+Omitted variables.
+
+### limitations-23
+Fixed effects control for stable differences between states and for national shocks, but not for state policies that change over time, such as rebates and zero-emission vehicle rules. If states with faster gasoline price rises also strengthened these policies, the model would attribute part of the policy effect to gasoline prices. Social factors are also missing. Political affiliation, for example, is strongly related to EV adoption in the United States even after income and gasoline prices are taken into account ([Davis, Li and Springel, 2026](https://ceepr.mit.edu/workingpaper/political-ideology-and-u-s-electric-vehicle-adoption/)).
+
+### limitations-24
+For these reasons, our findings should be interpreted as associations rather than causal effects.

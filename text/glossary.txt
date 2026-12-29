@@ -1,0 +1,104 @@
+<!-- version ea87bb61. Please keep this line. 请保留这一行。 -->
+
+# Glossary
+
+Change the words under a label. Keep the lines that start with ###. 只改标签下面的文字，不要改 ### 开头的行。
+
+### glossary-01
+Glossary
+
+### glossary-02
+Terms used on this site
+
+### glossary-03
+Clustered standard errors
+
+### glossary-04
+Standard errors that allow observations from the same state to be related across years.
+
+### glossary-05
+Confidence interval
+
+### glossary-06
+A range of plausible values for an estimate. A 95% interval comes from a method that contains the true value 95% of the time.
+
+### glossary-07
+Difference-in-differences
+
+### glossary-08
+A method that compares the change in a group affected by a policy with the change in a similar group that was not.
+
+### glossary-09
+Ecological fallacy
+
+### glossary-10
+Wrongly drawing conclusions about individuals from data about groups.
+
+### glossary-11
+A problem that arises when an explanatory variable is related to the error term, for example through reverse causality or omitted variables.
+
+### glossary-12
+EV share
+
+### glossary-13
+Battery-electric vehicles as a percentage of all registered vehicles in a state. It describes every vehicle on the register, not only new sales.
+
+### glossary-14
+Fixed effects
+
+### glossary-15
+Controls that remove everything constant within a state, and everything shared by all states in a year.
+
+### glossary-16
+Interaction term
+
+### glossary-17
+A term that tests whether the relationship between two variables depends on a third.
+
+### glossary-18
+K-means clustering
+
+### glossary-19
+A method that sorts cases into a chosen number of groups so that members of a group are as similar as possible.
+
+### glossary-20
+Moderating effect
+
+### glossary-21
+The way a third variable changes the strength or direction of the relationship between two others. We test for it with interaction terms.
+
+### glossary-22
+The probability of a result at least this strong if the null hypothesis were true.
+
+### glossary-23
+Percentage point
+
+### glossary-24
+The difference between two percentages. A rise from 1% to 3% is two percentage points.
+
+### glossary-25
+Permutation test
+
+### glossary-26
+A test that shuffles the data many times to see how often chance alone gives a result as strong as the real one.
+
+### glossary-27
+Silhouette score
+
+### glossary-28
+A measure from −1 to 1 of how well separated the groups are. Higher is better.
+
+### glossary-29
+Spatial autocorrelation
+
+### glossary-30
+The tendency of nearby places to have similar values.
+
+### glossary-31
+Rescaling a variable to a mean of 0 and a standard deviation of 1, so that variables in different units count equally.
+
+### glossary-32
+Welch’s t-test
+
+### glossary-33
+A test for a difference between two group means that does not assume equal variances.

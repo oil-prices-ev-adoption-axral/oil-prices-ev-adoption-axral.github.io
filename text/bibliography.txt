@@ -1,0 +1,128 @@
+<!-- version ea87bb61. Please keep this line. 请保留这一行。 -->
+
+# Bibliography
+
+Change the words under a label. Keep the lines that start with ###. 只改标签下面的文字，不要改 ### 开头的行。
+
+### bibliography-01
+Bibliography
+
+### bibliography-02
+References
+
+### bibliography-03
+Alshurideh, M.T., Alzoubi, H.M., Kurdi, B.A., Hamadneh, S., Ahmed, G., Al-Sulaiti, K., Bataineh, A.Q., Alquqa, E.K. and Ozturk, I. (2025) ‘Consumer and Economic Influences on Electric Vehicle Adoption: The Mediating Role of Attitudes and the Moderating Effect of Demographics’, *International Journal of Energy Economics and Policy*, 15(3), pp. 214–229. Available at: [https://doi.org/10.32479/ijeep.19313](https://doi.org/10.32479/ijeep.19313) (Accessed: 29 December 2026).
+
+### bibliography-04
+Anastasiadou, K. and Gavanas, N. (2022) ‘State-of-the-Art Review of the Key Factors Affecting Electric Vehicle Adoption by Consumers’, *Energies*, 15(24), 9409. Available at: [https://doi.org/10.3390/en15249409](https://doi.org/10.3390/en15249409) (Accessed: 27 December 2026).
+
+### bibliography-05
+Bushnell, J., Muehlegger, E. and Rapson, D. (2022) *Energy Prices and Electric Vehicle Adoption*. Energy Institute Working Paper 326. Available at: [https://haas.berkeley.edu/energy-institute/research/abstracts/wp-326/](https://haas.berkeley.edu/energy-institute/research/abstracts/wp-326/) (Accessed: 26 December 2026).
+
+### bibliography-06
+Davis, L.W., Li, J. and Springel, K. (2026) *Political Ideology and U.S. Electric Vehicle Adoption*. MIT Center for Energy and Environmental Policy Research Working Paper 2026-11. Available at: [https://ceepr.mit.edu/workingpaper/political-ideology-and-u-s-electric-vehicle-adoption/](https://ceepr.mit.edu/workingpaper/political-ideology-and-u-s-electric-vehicle-adoption/) (Accessed: 27 December 2026).
+
+### bibliography-07
+Internal Revenue Service (2025) *Clean Vehicle Tax Credits*. Available at: [https://www.irs.gov/clean-vehicle-tax-credits](https://www.irs.gov/clean-vehicle-tax-credits) (Accessed: 26 December 2026).
+
+### bibliography-08
+Jonas, T. and Macht, G.A. (2024) ‘Analyzing the urban-rural divide: Understanding geographic variations in charging behavior for a user-centered EVSE infrastructure’, *Journal of Transport Geography*, 116, 103859. Available at: [https://doi.org/10.1016/j.jtrangeo.2024.103859](https://doi.org/10.1016/j.jtrangeo.2024.103859) (Accessed: 29 December 2026).
+
+### bibliography-09
+Li, S., Tong, L., Xing, J. and Zhou, Y. (2017) ‘The Market for Electric Vehicles: Indirect Network Effects and Policy Design’, *Journal of the Association of Environmental and Resource Economists*, 4(1). Available at: [https://doi.org/10.1086/689702](https://doi.org/10.1086/689702) (Accessed: 26 December 2026).
+
+### bibliography-10
+Mukherjee, S.C. and Ryan, L. (2020) ‘Factors influencing early battery electric vehicle adoption in Ireland’, *Renewable and Sustainable Energy Reviews*, 118, 109504. Available at: [https://doi.org/10.1016/j.rser.2019.109504](https://doi.org/10.1016/j.rser.2019.109504) (Accessed: 27 December 2026).
+
+### bibliography-11
+Mutascu, M., Strango, C. and Sokic, A. (2024) ‘Demand for electric cars and oil prices: A wavelet approach’, *International Journal of Green Energy*, 21(15), pp. 3498–3520. Available at: [https://doi.org/10.1080/15435075.2024.2385420](https://doi.org/10.1080/15435075.2024.2385420) (Accessed: 29 December 2026).
+
+### bibliography-12
+Pandita, D., Bhatt, V., Kumar, V.V.R., Fatma, A. and Vapiwala, F. (2024) ‘Electrifying the future: analysing the determinants of electric vehicle adoption’, *International Journal of Energy Sector Management*, 18(6), pp. 1767–1786. Available at: [https://doi.org/10.1108/IJESM-06-2023-0004](https://doi.org/10.1108/IJESM-06-2023-0004) (Accessed: 29 December 2026).
+
+### bibliography-13
+Petrovic, D.T., Pesic, D.R., Petrovic, M.M. and Mijailovic, R.M. (2020) ‘Electric cars: Are they solution to reduce CO<sub>2</sub> emission?’, *Thermal Science*, 24(5), pp. 2879–2889. Available at: [https://doi.org/10.2298/TSCI191218103P](https://doi.org/10.2298/TSCI191218103P) (Accessed: 29 December 2026).
+
+### bibliography-14
+Rahman, A., Suryawan, I.W.K., Suhardono, S., Nguyen, V.V. and Lee, C.-H. (2025) ‘Determinants of electric vehicle adoption in urban and peri-urban areas’, *Energy for Sustainable Development*, 85, 101664. Available at: [https://doi.org/10.1016/j.esd.2025.101664](https://doi.org/10.1016/j.esd.2025.101664) (Accessed: 29 December 2026).
+
+### bibliography-15
+Rahman, M.M. and Thill, J.-C. (2024) ‘A Comprehensive Survey of the Key Determinants of Electric Vehicle Adoption: Challenges and Opportunities in the Smart City Context’, *World Electric Vehicle Journal*, 15(12), 588. Available at: [https://doi.org/10.3390/wevj15120588](https://doi.org/10.3390/wevj15120588) (Accessed: 27 December 2026).
+
+### bibliography-16
+Sinton, J., Cervini, G., Gkritza, K., Labi, S. and Song, Z. (2024) ‘Examining electric vehicle adoption at the postal code level in US states’, *Transportation Research Part D: Transport and Environment*. Available at: [https://doi.org/10.1016/j.trd.2024.104068](https://doi.org/10.1016/j.trd.2024.104068) (Accessed: 27 December 2026).
+
+### bibliography-17
+Tomkins, S., Yin, S., Vaishnav, P. and Stefanopoulou, A.G. (2026) ‘Quantifying real and perceived barriers to EV adoption in rural Michigan’, *Scientific Reports*, 16, 2742. Available at: [https://doi.org/10.1038/s41598-025-32478-w](https://doi.org/10.1038/s41598-025-32478-w) (Accessed: 29 December 2026).
+
+### bibliography-18
+UNDESA and UNFCCC (2024) *Synergy Solutions for Climate and SDG Action: Bridging the Ambition Gap for the Future We Want*. Available at: [https://sdgs.un.org/publications/synergy-solutions-climate-and-sdg-action-bridging-ambition-gap-future-we-want-56106](https://sdgs.un.org/publications/synergy-solutions-climate-and-sdg-action-bridging-ambition-gap-future-we-want-56106) (Accessed: 25 December 2026).
+
+### bibliography-19
+US Energy Information Administration (2026a) *State Energy Data System 2024: Prices and Expenditures, Technical Notes, Petroleum*. Available at: [https://www.eia.gov/state/seds/sep_fuel/notes/pr_petrol.pdf](https://www.eia.gov/state/seds/sep_fuel/notes/pr_petrol.pdf) (Accessed: 26 December 2026).
+
+### bibliography-20
+Westin, K., Jansson, J. and Nordlund, A. (2018) ‘The importance of socio-demographic characteristics, geographic setting, and attitudes for adoption of electric vehicles in Sweden’, *Travel Behaviour and Society*, 13, pp. 118–127. Available at: [https://doi.org/10.1016/j.tbs.2018.07.004](https://doi.org/10.1016/j.tbs.2018.07.004) (Accessed: 27 December 2026).
+
+### bibliography-21
+Data sources
+
+### bibliography-22
+Alternative Fuels Data Center (2026a) *Alternative Fueling Station Counts by State*. US Department of Energy. Counts saved on 14 November 2026. Available at: [https://afdc.energy.gov/stations/states](https://afdc.energy.gov/stations/states) (Accessed: 26 December 2026).
+
+### bibliography-23
+Alternative Fuels Data Center (2026b) *Vehicle Registration Counts by State*. US Department of Energy. Available at: [https://afdc.energy.gov/vehicle-registration](https://afdc.energy.gov/vehicle-registration) (Accessed: 29 December 2026).
+
+### bibliography-24
+US Census Bureau (2021) *State Population Totals: 2010–2020*. Vintage 2020 estimates, used for 2018 and 2019. Available at: [https://www.census.gov/programs-surveys/popest/technical-documentation/research/evaluation-estimates/2020-evaluation-estimates/2010s-state-total.html](https://www.census.gov/programs-surveys/popest/technical-documentation/research/evaluation-estimates/2020-evaluation-estimates/2010s-state-total.html) (Accessed: 29 December 2026).
+
+### bibliography-25
+US Census Bureau (2024a) *American Community Survey 5-Year Estimates, 2019–2023. Table DP03: Selected Economic Characteristics*. File saved on 10 November 2026. Available at: [https://data.census.gov/table/ACSDP5Y2023.DP03](https://data.census.gov/table/ACSDP5Y2023.DP03) (Accessed: 29 December 2026).
+
+### bibliography-26
+US Census Bureau (2024b) *Cartographic Boundary Files: States, 1:20,000,000*. File cb_2024_us_state_20m. Available at: [https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html](https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html) (Accessed: 29 December 2026).
+
+### bibliography-27
+US Census Bureau (2026) *State Population Totals and Components of Change*. Vintage 2026 estimates, used for 2020 to 2024. Available at: [https://www.census.gov/data/datasets/time-series/demo/popest/2020s-state-total.html](https://www.census.gov/data/datasets/time-series/demo/popest/2020s-state-total.html) (Accessed: 29 December 2026).
+
+### bibliography-28
+US Energy Information Administration (2026b) *State Energy Data System (SEDS): Complete Data*. Motor gasoline prices. Available at: [https://www.eia.gov/state/seds/seds-data-complete.php](https://www.eia.gov/state/seds/seds-data-complete.php) (Accessed: 29 December 2026).
+
+### bibliography-29
+US Energy Information Administration (2026c) *Electricity: Historical State Data*. Average residential price. Available at: [https://www.eia.gov/electricity/data/state/](https://www.eia.gov/electricity/data/state/) (Accessed: 29 December 2026).
+
+### bibliography-30
+Software
+
+### bibliography-31
+We used Python in Google Colab, with these libraries. The interactive charts are written in JavaScript.
+
+### bibliography-32
+**GeoPandas** Fleischmann, M., Van den Bossche, J., Jordahl, K., Richards, M.J., McBride, J., Wasserman, J., Ward, B. and Wolf, L.J. (2026) ‘GeoPandas: Fundamental data structures for vector spatial data in Python’, *Computers, Environment and Urban Systems*, 130, 102495. Available at: [https://doi.org/10.1016/j.compenvurbsys.2026.102495](https://doi.org/10.1016/j.compenvurbsys.2026.102495).
+
+### bibliography-33
+**Matplotlib** Hunter, J.D. (2007) ‘Matplotlib: A 2D Graphics Environment’, *Computing in Science & Engineering*, 9(3), pp. 90–95. Available at: [https://doi.org/10.1109/MCSE.2007.55](https://doi.org/10.1109/MCSE.2007.55).
+
+### bibliography-34
+**NumPy** Harris, C.R. *et al.* (2020) ‘Array programming with NumPy’, *Nature*, 585, pp. 357–362. Available at: [https://doi.org/10.1038/s41586-020-2649-2](https://doi.org/10.1038/s41586-020-2649-2).
+
+### bibliography-35
+**pandas** McKinney, W. (2010) ‘Data Structures for Statistical Computing in Python’, *Proceedings of the 9th Python in Science Conference*, pp. 56–61. Available at: [https://doi.org/10.25080/Majora-92bf1922-00a](https://doi.org/10.25080/Majora-92bf1922-00a).
+
+### bibliography-36
+**Plotly** Plotly Technologies Inc. (2015) *Collaborative data science*. Montréal, QC. Available at: [https://plot.ly](https://plot.ly).
+
+### bibliography-37
+**scikit-learn** Pedregosa, F. *et al.* (2011) ‘Scikit-learn: Machine Learning in Python’, *Journal of Machine Learning Research*, 12, pp. 2825–2830. Available at: [https://jmlr.org/papers/v12/pedregosa11a.html](https://jmlr.org/papers/v12/pedregosa11a.html).
+
+### bibliography-38
+**SciPy** Virtanen, P. *et al.* (2020) ‘SciPy 1.0: Fundamental Algorithms for Scientific Computing in Python’, *Nature Methods*, 17, pp. 261–272. Available at: [https://doi.org/10.1038/s41592-019-0686-2](https://doi.org/10.1038/s41592-019-0686-2).
+
+### bibliography-39
+**seaborn** Waskom, M.L. (2021) ‘seaborn: statistical data visualization’, *Journal of Open Source Software*, 6(60), 3021. Available at: [https://doi.org/10.21105/joss.03021](https://doi.org/10.21105/joss.03021).
+
+### bibliography-40
+**statsmodels** Seabold, S. and Perktold, J. (2010) ‘statsmodels: Econometric and Statistical Modeling with Python’, *Proceedings of the 9th Python in Science Conference*, pp. 92–96. Available at: [https://doi.org/10.25080/Majora-92bf1922-011](https://doi.org/10.25080/Majora-92bf1922-011).
+
+### bibliography-41
+**us-atlas** Bostock, M. (2019) *US Atlas TopoJSON*, version 3.0.1. State shapes for the interactive maps, from Census Bureau boundary files. Available at: [https://github.com/topojson/us-atlas](https://github.com/topojson/us-atlas).

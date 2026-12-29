@@ -1,0 +1,113 @@
+<!-- version ea87bb61. Please keep this line. 请保留这一行。 -->
+
+# Introduction (Alex)
+
+Change the words under a label. Keep the lines that start with ###. 只改标签下面的文字，不要改 ### 开头的行。
+
+### introduction-01
+Introduction
+
+### introduction-02
+Context and motivation
+
+### introduction-03
+Theoretical Background
+
+### introduction-04
+As part of the United Nations Sustainable Development Goals (SDGs), climate action requires governments and organisations to reduce carbon emissions to secure a healthy and productive future generation (UNDESA and UNFCCC, 2024). As Petrovic et al. (2020) suggest, replacing internal combustion engine vehicles (ICEVs) with electric vehicles (EVs) could effectively achieve this objective in the transport sector.
+
+### introduction-05
+Traditional economic theory suggests that, as a complementary good, a more volatile oil price would reduce people’s demand for ICEVs. It is then suggested that electrification will be sped up as people switch to the new type of vehicles which are independent of oil price fluctuations, known as the substitution effect (Mutascu, Strango and Sokic, 2024).
+
+### introduction-06
+Research puzzle
+
+### introduction-07
+The research puzzle faced by researchers is that the demand for EVs is bounded by a variety of factors such as geographical differences, economic differences and infrastructure level. It should be noticed that such conditions could enhance or weaken the theoretical relationship, which leaves the question: in what condition will EVs be promoted naturally by the market rather than the government-policy?
+
+### introduction-08
+Research Target
+
+### introduction-09
+This project is carried out using data in the United States.
+
+### introduction-10
+Aims and objectives
+
+### introduction-11
+Aim
+
+### introduction-12
+The central goal of the project is to investigate under what circumstances oil-price changes would promote electrification of transport, particularly in the private car market. The research result is fruitful for policymakers, as the scale of market promotion could be outlined from the external factors faced by the regions. It could reduce administrative costs by enabling governments to stimulate the least affected areas and markets and save resources elsewhere.
+
+### introduction-13
+Objectives and Hypotheses
+
+### introduction-14
+Null Hypotheses (H0)
+
+### introduction-15
+Alternative Hypotheses (H1)
+
+### introduction-16
+To analyse the spatial distribution and geographical patterns of electrification across the United States, identifying regional clusters and spatial relationships.
+
+### introduction-17
+There is no statistically significant spatial autocorrelation in EV adoption rate across the United States.
+
+### introduction-18
+There is a statistically significantly positive spatial autocorrelation in EV adoption rate across the United States.
+
+### introduction-19
+To classify the United States regions into distinct groups by K-means clustering based on factors like oil prices, electricity prices, income levels and EV charger infrastructure density.
+
+### introduction-20
+There is no statistically significant difference in EV adoption rate across the K-means clusters.
+
+### introduction-21
+There are statistically significant differences in EV adoption rate across the K-means clusters.
+
+### introduction-22
+To investigate the linear relationship between EV adoption and key influencing factors, including oil prices, and electricity prices.
+
+### introduction-23
+Oil price has no statistically significant correlation with EV adoption rate.
+
+### introduction-24
+Oil price has a statistically significant correlation with EV adoption rate.
+
+### introduction-25
+Electricity price has no statistically significant correlation with EV adoption rates
+
+### introduction-26
+Electricity price has a statistically significant correlation with EV adoption rate.
+
+### introduction-27
+To investigate if the relationship between oil price and EV adoption is bounded with certain conditions, particularly with income level and charging infrastructure density.
+
+### introduction-28
+The interaction between income level and oil prices rates has no statistically significant correlation with EV adoption rate.
+
+### introduction-29
+The interaction between income level and oil prices rates has a statistically significantly positive correlation with EV adoption rate.
+
+### introduction-30
+The interaction between charging infrastructure density and oil prices rates has no statistically significant correlation with EV adoption rate.
+
+### introduction-31
+The interaction between charging infrastructure density and oil prices rates has a statistically significantly positive correlation with EV adoption rate.
+
+### introduction-32
+Literature Review
+
+### introduction-33
+State-of-the-art research on EV adoption agrees that it is driven by a variety of factors, which should be assessed from different perspectives. Pandita et al. (2024) suggested that financial incentives, social determinants, consumer awareness, and charging infrastructure availability affect people’s willingness to adopt transport electrification. It is agreed by Rahman and Thill (2024), who further argued that the effect of socio-economic features, including self-identity, income patterns, education level, vehicle ownership and political affiliation, plays a major role in determining consumer preference, as a behavioural effect. On the issue of infrastructure level, Rahman et al. (2025) added that since EVs are mainly adopted for short-distance travel, the availability and costs of charging infrastructure for residential use play a critical role.
+
+### introduction-34
+However, existing research has some methodological limitations that weaken its reliability. Firstly, the cross-sectional research was carried out using consumer surveys, which creates a gap between actual EV adoption rates (Tomkins et al., 2026). Alshurideh et al. (2025) outlined that although behavioural issues affect people’s response to surveys, they usually take a longer response time to make more rational decisions in purchasing EVs, where their decisions are mainly driven by economic determinants. It is also difficult to model consumers’ consensus and awareness, as environmental concern hardly affects people’s choice of vehicle (Anastasiadou and Gavanas, 2022). Modelling the root cause behind people’s behavioural patterns, mostly economic factors, would give a more fruitful result compared with integrating behaviour in the simulation.
+
+### introduction-35
+There has been an increasing amount of research focusing on how spatial patterns affect consumers’ adoption of EVs, with a research gap in the United States. Using evidence from Ireland, Mukherjee and Ryan (2020), by allocating regions into different clusters, found that both the distance to the nearest charging point and the spread of selling agency have a significant effect on demand. This further explains that for charging infrastructure, rather than the total amount, the spatial distribution matters more for EV adoption. Furthermore, Westin, Jansson and Nordlund (2018) also argued, based on evidence from Sweden, that community distribution and spending patterns of neighbours could affect people’s preferences. Jonas and Macht (2024) also emphasised the significance of regional networks. Their evidence from Canada shows that a comprehensive network design, involving road condition, infrastructure availability, channel distribution and community design, could also enhance the effect.
+
+### introduction-36
+This project aims to meet and compensate for the current research gaps. Firstly, the methodological limitation of the consumer survey is replaced by objective data, which would accurately represent consumption patterns. Moreover, a range of significant socio-economic factors was selected, aimed at investigating the root cause of consumer habits, with a weight on economic issues rather than behavioural patterns. Lastly, a spatial analysis and clustering were done on the United States, identifying network patterns and how geographical factors shape people’s preference on EV substitution. As done in a national-and-local level, both economic spatial indicators and networks systems can be effectively assessed.

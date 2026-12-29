@@ -1,0 +1,194 @@
+<!-- version ea87bb61. Please keep this line. 请保留这一行。 -->
+
+# Home
+
+Change the words under a label. Keep the lines that start with ###. 只改标签下面的文字，不要改 ### 开头的行。
+
+### home-01
+From Pump to Plug
+
+### home-02
+Under what circumstances do oil price changes promote electric vehicle adoption across US states?
+
+### home-03
+Our main model includes gasoline price change and electricity price. We then test whether household income, public charging or region changes the relationship between gasoline price change and EV share.
+
+### home-04
+What this project asks
+
+### home-05
+Our main model relates EV share to gasoline price change and electricity price. Faster gasoline price growth is associated with a higher EV share, while electricity price shows no clear relationship with EV share. We ask under what conditions the relationship between gasoline price change and EV share becomes stronger or weaker. In statistical terms, we test for a moderating effect.
+
+### home-06
+Our answer: income and public charging do not clearly change the relationship between gasoline price change and EV share. Region does, but only slightly.
+
+### home-07
+Choose a condition to compare the result with and without it.
+
+### home-08
+How much higher EV share is when gasoline prices grow 10 percentage points faster
+
+### home-09
+The yellow line marks the result without any condition. The pale bars are 95% confidence intervals. State counts include Washington, D.C.
+
+### home-10
+Without any condition
+
+### home-11
+Higher EV share, the same figure for every state
+
+### home-12
+This is the main model. Compared with an EV share of 1.00%, it means 1.08%.
+
+### home-13
+Does household income matter?
+
+### home-14
+Without income
+
+### home-15
+8.0% in all states
+
+### home-16
+With income
+
+### home-17
+7.9% in lower-income states<br>7.3% in higher-income states
+
+### home-18
+Compared with an EV share of 1.00%, this means 1.08% in lower-income states and 1.07% in higher-income states. The difference is not significant (p = 0.18).
+
+### home-19
+Does public charging matter?
+
+### home-20
+Without charging
+
+### home-21
+8.0% in all states
+
+### home-22
+With charging
+
+### home-23
+7.9% in states with fewer chargers<br>7.7% in states with more chargers
+
+### home-24
+Compared with an EV share of 1.00%, both mean about 1.08%. The difference is not significant (p = 0.68).
+
+### home-25
+Does region matter?
+
+### home-26
+Without region
+
+### home-27
+8.0% in all states
+
+### home-28
+With region
+
+### home-29
+West 10.2%<br>South 9.1%<br>Northeast 8.5%<br>Midwest 8.5%
+
+### home-30
+Compared with an EV share of 1.00%, this means between 1.08% and 1.10%. The eastern states fall into two Census regions, the Northeast and the South. A Wald test rejects equal results in all four regions (p = 0.028), but the gap is small.
+
+### home-31
+The results are associations, not causal effects, and the main result weakens when states are compared within the same region. [Read the regression](#analysis-regression) or [the limitations](#limitations).
+
+### home-32
+Where is EV share already high?
+
+### home-33
+This is background to our question. It describes the level of EV share in each state, not the response to gasoline prices.
+
+### home-34
+Electricity price
+
+### home-35
+Correlation with EV share, all states and years
+
+### home-36
+States with expensive electricity tend to have higher EV shares, but they also tend to have higher incomes. The regression follows changes within each state, and there the sign reverses: a price 1 cent per kWh higher is associated with a 2.3% lower EV share. This is not significant at the 5% level.
+
+### home-37
+[Read the regression](#analysis-regression)
+
+### home-38
+Household income
+
+### home-39
+Richer states tend to have higher EV shares.
+
+### home-40
+[See the data on income and charging](#drivers)
+
+### home-41
+Public charging
+
+### home-42
+States with more chargers per person tend to have higher EV shares. The direction is unclear, because more EVs may also attract more chargers.
+
+### home-43
+Location
+
+### home-44
+Correlation with the average EV share of neighbouring states, 2024
+
+### home-45
+States with many EVs tend to border one another. The real map gives a stronger correlation than all 999 random shuffles of the same data.
+
+### home-46
+[Read the spatial analysis](#analysis-spatial)
+
+### home-47
+All four state measures together
+
+### home-48
+K-means sorts the states by gasoline price, electricity price, income and charging. EV share was not used to form the groups, yet it differs between them.
+
+### home-49
+[See the three types of state](#analysis-kmeans)
+
+### home-50
+Average EV share in each type of state, 2023: electric vehicles as a percentage of all registered vehicles. The last group contains only Alaska, California and Hawaii.
+
+### home-51
+Pick a state and follow it through the site
+
+### home-52
+Your state is ringed in yellow on the maps and state charts. Choose a measure from the list to colour the map by it.
+
+### home-53
+What we found
+
+### home-54
+The route
+
+### home-55
+Why conditions might change the link between oil prices and EVs, what we ask and what earlier studies found.
+
+### home-56
+The data and the three methods: spatial analysis, K-means clustering and regression.
+
+### home-57
+EV adoption over time, across the map and against gasoline prices, electricity prices, income and charging.
+
+### home-58
+Background: do states with many EVs sit next to each other?
+
+### home-59
+Background: which types of state exist when gasoline price, electricity price, income and charging are combined?
+
+### home-60
+Our main test: how are gasoline price change and electricity price related to EV share? Does the relationship between gasoline price change and EV share depend on income, public charging or region?
+
+### home-61
+What the data and methods cannot show.
+
+### home-62
+The answer to our question, and what could come next.
+
+### home-63
+The three Python notebooks and the data files behind every figure.

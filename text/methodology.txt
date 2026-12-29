@@ -1,0 +1,212 @@
+<!-- version ea87bb61. Please keep this line. 请保留这一行。 -->
+
+# Methodology
+
+Change the words under a label. Keep the lines that start with ###. 只改标签下面的文字，不要改 ### 开头的行。
+
+### methodology-01
+Methodology
+
+### methodology-02
+Data sources
+
+### methodology-03
+Everything on this site is built from these public data for the 50 states and Washington, D.C.
+
+### methodology-04
+Used for
+
+### methodology-05
+Registered vehicles by fuel type
+
+### methodology-06
+[Alternative Fuels Data Center (AFDC)](https://afdc.energy.gov/vehicle-registration)
+
+### methodology-07
+2018–2024, 50 states and Washington, D.C.; 2025 for Figure 1 only
+
+### methodology-08
+EV share, in all three analyses
+
+### methodology-09
+Gasoline price
+
+### methodology-10
+[US Energy Information Administration (EIA)](https://www.eia.gov/state/seds/seds-data-complete.php)
+
+### methodology-11
+2017–2024, converted to dollars per gallon
+
+### methodology-12
+K-means and regression
+
+### methodology-13
+Residential electricity price
+
+### methodology-14
+[US Energy Information Administration (EIA)](https://www.eia.gov/electricity/data/state/)
+
+### methodology-15
+2018–2024, cents per kWh
+
+### methodology-16
+K-means and regression
+
+### methodology-17
+Median household income
+
+### methodology-18
+[US Census Bureau, American Community Survey (ACS)](https://data.census.gov/table/ACSDP5Y2023.DP03)
+
+### methodology-19
+2019–2023 five-year estimates
+
+### methodology-20
+K-means and regression
+
+### methodology-21
+Public charging ports
+
+### methodology-22
+[Alternative Fuels Data Center (AFDC)](https://afdc.energy.gov/stations/states)
+
+### methodology-23
+One snapshot, saved on 14 November 2026
+
+### methodology-24
+K-means and regression
+
+### methodology-25
+State population
+
+### methodology-26
+[US Census Bureau, Population Estimates Program](https://www.census.gov/data/datasets/time-series/demo/popest/2020s-state-total.html)
+
+### methodology-27
+Charging ports per 1,000 people
+
+### methodology-28
+State boundaries
+
+### methodology-29
+[US Census Bureau](https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html)
+
+### methodology-30
+2024 boundary file, 1:20 million
+
+### methodology-31
+Maps and neighbours
+
+### methodology-32
+[Download the data files](#code-files) or see the [full references](#data-references).
+
+### methodology-33
+Spatial analysis
+
+### methodology-34
+**Why spatial analysis.** The fixed-effects regression examines changes within states over time, whereas K-means groups states by their economic and infrastructure characteristics. Spatial analysis complements both methods by asking whether geographically neighbouring states exhibit similar EV adoption rates and whether this spatial pattern changes over time.
+
+### methodology-35
+**Data and preparation.** The study covers the United States from 2018 to 2024. Vehicle registration data from the Alternative Fuels Data Center (AFDC) contain 357 observations (50 states and Washington, D.C. over seven years), with no missing values or duplicate state-year records. EV share is the number of battery-electric vehicles (the Electric (EV) category, excluding plug-in hybrids) divided by the total registrations across all 12 fuel categories in the dataset, multiplied by 100. This measures the share of the registered vehicle stock, not new vehicle sales.
+
+### methodology-36
+**Spatial data and mapping.** The 2024 US Census Bureau state boundary shapefile (1:20 million) is imported using GeoPandas. State names are matched to the registration data, excluding Puerto Rico and retaining 51 regions with no missing EV shares in 2024. Choropleth maps show the distribution in 2024 and compare 2018, 2021 and 2024 on the same colour scale (0–4.1%). The contiguous United States is projected to EPSG:5070 for mapping; Alaska and Hawaii are displayed separately for 2024. A change map plots the 2024 EV share minus the 2018 share, measured in percentage points.
+
+### methodology-37
+**Neighbourhood analysis.** A spatial self-join (`gpd.sjoin()`, predicate='touches') identifies regions whose polygons touch at an edge or point. This yields 218 directed neighbour pairs (109 unique undirected pairs). Alaska and Hawaii are excluded because they lack contiguous neighbours, leaving 48 states and Washington, D.C. Each region's neighbouring EV share is the equally weighted mean of its neighbours' EV shares. Pearson's correlation coefficient (r), calculated using `np.corrcoef()`, measures the association between each region's EV share and its neighbouring mean. This measure is calculated separately for each year using the same adjacency relationships.
+
+### methodology-38
+Who counts as a neighbour?
+
+### methodology-39
+Click any state on the map. Its neighbours are outlined, and their average EV share is the value used in the spatial correlation.
+
+### methodology-40
+**Statistical testing and robustness.** Under the null hypothesis, EV shares are randomly assigned across the 49 regions, with their adjacency relationships held fixed. A one-sided permutation test randomly reallocates shares 999 times (NumPy random seed 0), recalculating neighbouring means and the correlation each time. The p-value is (number of permuted coefficients at least as large as the observed coefficient + 1) / (999 + 1). Regions are classified as High–High, High–Low, Low–High or Low–Low relative to the respective sample means of own and neighbouring EV shares. These are descriptive categories, not significance-tested local clusters. To assess robustness, California is removed as both a focal region and a neighbour; neighbouring means, the correlation and the permutation test are then recalculated.
+
+### methodology-41
+K-means clustering of states
+
+### methodology-42
+1. Why K-means
+
+### methodology-43
+The fixed effects regression compares each state with itself over time, so it removes the lasting differences between states. These differences are also of interest: some states have expensive fuel, high incomes or many chargers, while others do not. We therefore used K-means clustering to find out what types of state exist and whether EV share differs between them. This analysis is descriptive and does not show cause and effect.
+
+### methodology-44
+2. Data
+
+### methodology-45
+We built a table with one row for each of the 50 states and the District of Columbia. Four variables were used: gasoline price, residential electricity price, median household income and public charging ports per 1,000 people. We used 2023 values to match the income data, which are 2019–2023 five-year estimates. The charging data come from the Alternative Fuels Data Center (AFDC) and were saved on 14 November 2026, so they show current public ports, not a 2023 figure. Dividing ports by population allows large and small states to be compared fairly.
+
+### methodology-46
+3. Standardisation
+
+### methodology-47
+K-means groups states by the distance between their values. Income is measured in tens of thousands of dollars and gasoline price in single dollars, so income would dominate the result. We standardised each variable to have a mean of 0 and a standard deviation of 1, which gives them equal weight.
+
+### methodology-48
+4. How the groups were formed
+
+### methodology-49
+K-means assigns each state to the nearest group centre, recalculates the centres, and repeats until no state changes group. We ran it from 50 random starting points and kept the best result. EV share was not used to form the groups, so it could be compared between them afterwards.
+
+### methodology-50
+Watch K-means find the groups
+
+### methodology-51
+Each dot is a state. Press the button to run the algorithm one move at a time. This demonstration uses only income and charging ports so that it fits on a flat chart; the analysis uses all four variables.
+
+### methodology-52
+5. Choosing the number of groups
+
+### methodology-53
+We compared solutions with two to seven groups. The elbow plot showed no clear bend (Figure K1). The silhouette score, which measures how well separated the groups are, was highest for two groups (0.460), but three groups scored almost the same (0.453). The third group separated Alaska, California and Hawaii, where energy prices are very high. Because energy prices are central to our question, we chose three groups.
+
+### methodology-54
+Figure K1. Choosing the number of groups
+
+### methodology-55
+Regression
+
+### methodology-56
+The data include vehicle registrations, gasoline prices, residential electricity prices, charging infrastructure, 2019-2023 ACS 5-year income estimates, and 2025 registration reference data. The 2025 data are used only for trend plots and are excluded from the regression. Since state names are formatted differently across datasets, `dict(zip())` is used to map state names to their two-letter abbreviations.
+
+### methodology-57
+During data cleaning, EV share (ev_share) is calculated by dividing the number of electric vehicles by the total number of vehicles across all fuel types. The gasoline price data are already in long format, with one row for each state and year. Prices in dollars per million Btu are then approximately converted to dollars per gallon. `groupby().pct_change()` is used to calculate annual gasoline price changes for each state, with 2017 data used to calculate the change in 2018. The code also extracts the 2023 median household income and calculates the number of public charging ports per 1,000 people, using 2024 state population.
+
+### methodology-58
+The datasets are then merged into a panel dataset using `merge()` by state and year. `dropna()` is used as a safeguard against missing gasoline price changes or electricity prices. The final sample covers all 50 states and Washington, D.C., with 357 observations. The dependent variable is log-transformed to reduce right skewness and allow coefficients to be interpreted in terms of relative changes. `np.select()` is used to classify states into the four Census regions. High income and high charging density are coded as binary variables (0/1), using the median as the cutoff. `describe()` provides descriptive statistics for the main variables. Finally, high- and low-gasoline-price states in 2024 are compared using Welch's t-test ( equal_var=False ), which does not assume equal variances between the two groups.
+
+### methodology-59
+The regression analysis uses `smf.ols()` to estimate four types of models. A custom `fit()` function is used to cluster standard errors by state, and `summary_col()` presents the results side by side. In the model specifications, FE denotes state and year fixed effects. Each model also includes an error term.
+
+### methodology-60
+**Main model**. A two-way fixed-effects model is used. C(State) controls for time-invariant differences across states, while C(Year) controls for annual changes common to all states. The model estimates the relationship between gasoline price changes, electricity prices, and the log of EV share.
+
+### methodology-61
+log(EVShare) = β<sub>1</sub> × Gasoline Price Change + β<sub>2</sub> × Electricity Price + FE
+
+### methodology-62
+What fixed effects remove
+
+### methodology-63
+Each dot is one state in one year. Take away each state’s own average, then each year’s average, and see how little variation in gasoline price changes is left for the main model to use.
+
+### methodology-64
+**Interaction models**. To test whether states with different characteristics respond differently to gasoline price changes, interaction terms are added to the main model. Three specifications are estimated: one including only the interaction between gasoline price changes and high income, one including only the interaction between gasoline price changes and high charging density, and one including both interactions. The full specification is:
+
+### methodology-65
+log(EVShare) = β<sub>1</sub> × Gasoline Price Change + β<sub>2</sub> × Electricity Price + β<sub>3</sub> × (Gasoline Price Change × High Income) + β<sub>4</sub> × (Gasoline Price Change × High Charging Density) + FE
+
+### methodology-66
+A Wald test is also used to test whether the gasoline price coefficients are equal across the four regions.
+
+### methodology-67
+**Level-based robustness model**. The dependent variable is changed from its logarithmic form back to the original EV share, while all other variables remain unchanged. This tests whether the results depend on the log transformation.
+
+### methodology-68
+**Model excluding California**. The main model is re-estimated after excluding California to test whether the results are primarily driven by this state.
+
+### methodology-69
+A total of 13 figures are generated, including national EV stock trends, bar charts of the ten states with the highest and lowest EV shares, regional gasoline price trends, regional EV share trends, scatterplots showing the relationships between EV share and gasoline price changes, income, and charging density, a correlation matrix, a plot showing the relationship after controlling for fixed effects, residual diagnostic plots (including a Q-Q plot), a regional gasoline price coefficient plot, and a model coefficient comparison plot. Two tables are generated as well.

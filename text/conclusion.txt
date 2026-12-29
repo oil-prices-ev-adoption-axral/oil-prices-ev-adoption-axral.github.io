@@ -1,0 +1,107 @@
+<!-- version ea87bb61. Please keep this line. 请保留这一行。 -->
+
+# Conclusion (Siyan)
+
+Change the words under a label. Keep the lines that start with ###. 只改标签下面的文字，不要改 ### 开头的行。
+
+### conclusion-01
+Conclusion
+
+### conclusion-02
+This project asked under what circumstances oil price changes promote EV adoption across US states. Our main model includes gasoline price change and electricity price. We then tested whether the relationship between gasoline price change and EV share depends on household income, public charging or region. In the main model, faster gasoline price growth is associated with a higher EV share. A higher electricity price is associated with a lower EV share, but this result is not significant at the 5% level (p = 0.08). Income and charging do not significantly change the relationship between gasoline price change and EV share, and the differences between regions are small. These conditions relate more clearly to the level of EV adoption, which is highest where higher incomes, more public charging and neighbouring states with high adoption occur together.
+
+### conclusion-03
+Key Findings
+
+### conclusion-04
+Table C1 summarises the result for each hypothesis.
+
+### conclusion-05
+Table C1. Results for each hypothesis
+
+### conclusion-06
+Hypothesis tested
+
+### conclusion-07
+Main evidence
+
+### conclusion-08
+EV share is spatially autocorrelated
+
+### conclusion-09
+EV share differs across K-means clusters
+
+### conclusion-10
+Averages of 0.54%, 1.43% and 2.09%; Welch’s t-test between the first two groups: t = 5.69, p < 0.001
+
+### conclusion-11
+Gasoline price change is related to EV share
+
+### conclusion-12
+1 percentage point faster gasoline price growth: 0.77% higher EV share, p = 0.001
+
+### conclusion-13
+Electricity price is related to EV share
+
+### conclusion-14
+1 cent/kWh higher price: 2.3% lower EV share, p = 0.08
+
+### conclusion-15
+Income moderates the relationship between gasoline price change and EV share
+
+### conclusion-16
+Interaction coefficient −0.0006, not significant
+
+### conclusion-17
+Charging density moderates the relationship between gasoline price change and EV share
+
+### conclusion-18
+Interaction coefficient 0.0001, not significant
+
+### conclusion-19
+EV adoption depends on place.
+
+### conclusion-20
+States with high EV shares tend to border one another. This pattern appears in every year from 2018 to 2024 and is consistent with [Sinton et al. (2024)](https://doi.org/10.1016/j.trd.2024.104068). The K-means results add that states with higher incomes and more chargers average an EV share of 1.43%, compared with 0.54% in states with lower incomes and few chargers.
+
+### conclusion-21
+Gasoline price change has a positive but fragile relationship with EV adoption.
+
+### conclusion-22
+In the main model, gasoline price growth that is 10 percentage points faster is associated with an EV share about 8% higher. The estimate is 10.2% in the West, 9.1% in the South and 8.5% in the Northeast and Midwest. A Wald test rejects equal estimates across regions (p = 0.028), but the differences are small. The direction is consistent with the substitution effect and with evidence from California ([Bushnell, Muehlegger and Rapson, 2022](https://haas.berkeley.edu/energy-institute/research/abstracts/wp-326/)). However, the result weakens when states are compared within the same region.
+
+### conclusion-23
+Electricity prices show no clear effect on EV adoption.
+
+### conclusion-24
+States with higher electricity prices tend to have higher EV shares (0.47), but they also tend to have higher incomes. The main model follows changes within each state and gives the opposite sign: a price 1 cent per kWh higher is associated with an EV share about 2.3% lower. This result is not significant at the 5% level (p = 0.08). Higher running costs may discourage EV adoption, but our data cannot confirm this.
+
+### conclusion-25
+Income and charging relate to the level of EV adoption, not to the response to gasoline prices.
+
+### conclusion-26
+Both are positively correlated with EV share (0.50 and 0.51), and the income result agrees with the review by [Rahman and Thill (2024)](https://doi.org/10.3390/wevj15120588). However, neither significantly changes the relationship between gasoline price change and EV share. We therefore cannot confirm that oil price changes promote EVs more strongly in richer or better-equipped states.
+
+### conclusion-27
+Implications
+
+### conclusion-28
+These findings suggest that governments should not rely on gasoline prices to deliver electrification. Support could instead be matched to local conditions: basic public charging and purchase support in lower-income states with few chargers, and better access for residents without home charging in states where EV adoption is already high. State action may matter more now that federal tax credits have ended for vehicles acquired after 30 September 2025 ([Internal Revenue Service, 2025](https://www.irs.gov/clean-vehicle-tax-credits)). Our clusters describe broad patterns. They should guide further local research, not rank states or decide funding on their own.
+
+### conclusion-29
+Future Research
+
+### conclusion-30
+Three improvements would help to address the main limitations:
+
+### conclusion-31
+**Charging data for each year.** We used a single count of public chargers from November 2026. The same source, the [Alternative Fuels Data Center (2026a)](https://afdc.energy.gov/stations/states), also provides past counts from 2014. These would help to show whether chargers come before or after EV adoption.
+
+### conclusion-32
+**New registrations by county**, matched with monthly local gasoline prices, would capture faster and more local responses.
+
+### conclusion-33
+**Records of state policy changes** would allow a difference-in-differences comparison between states that introduce a policy and similar states that do not.
+
+### conclusion-34
+Overall, EV adoption in the United States is growing but uneven. The differences between states in income, charging and location are clearer than the effects of gasoline and electricity prices. Understanding how these conditions work together is the next step for both research and policy.

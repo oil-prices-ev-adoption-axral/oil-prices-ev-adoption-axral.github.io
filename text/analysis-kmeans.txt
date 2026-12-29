@@ -1,0 +1,77 @@
+<!-- version ea87bb61. Please keep this line. 请保留这一行。 -->
+
+# Kmeans (Zixuan)
+
+Change the words under a label. Keep the lines that start with ###. 只改标签下面的文字，不要改 ### 开头的行。
+
+### analysis-kmeans-01
+K-means clustering: three types of state
+
+### analysis-kmeans-02
+1. The three groups
+
+### analysis-kmeans-03
+K-means separated the states into three groups (Figure K2). The first contains 33 states with lower incomes and few chargers. The second contains 15 states with higher incomes and more chargers. The third contains only Alaska, California and Hawaii, which have very high energy prices. The groups partly follow geography: all 12 Midwestern states are in the first group, while eight of the nine Northeastern states are in the second. The West is spread across all three, so region alone does not describe a state well.
+
+### analysis-kmeans-04
+Figure K2. Three types of state (K-means, 2023)
+
+### analysis-kmeans-05
+Click a group in the key to single it out.
+
+### analysis-kmeans-06
+2. What makes each group different
+
+### analysis-kmeans-07
+Figure K3 shows how far each group is from the average state, and Table 1 gives the averages. The first group is below average on all four variables. The second stands out most for charging density and income. The third stands out for energy prices: its gasoline price is about three standard deviations above average.
+
+### analysis-kmeans-08
+Figure K3. What makes each group different
+
+### analysis-kmeans-09
+Table 1. Average values for each group (2023; charging ports as of 14 November 2026)
+
+### analysis-kmeans-10
+Gasoline ($/gal)
+
+### analysis-kmeans-11
+Electricity (¢/kWh)
+
+### analysis-kmeans-12
+Ports per 1,000
+
+### analysis-kmeans-13
+EV share (%)
+
+### analysis-kmeans-14
+Lower income, few chargers
+
+### analysis-kmeans-15
+Higher income, more chargers
+
+### analysis-kmeans-16
+Very high energy prices
+
+### analysis-kmeans-17
+3. EV share in each group
+
+### analysis-kmeans-18
+EV share was not used to form the groups, yet it differs between them (Figure K4). It averages 0.54% in the first group and 1.43% in the second, which is more than twice as high. The third group has the highest average, 2.09%, but this hides large differences: California has 3.41% and Hawaii 2.37%, while Alaska has only 0.48%.
+
+### analysis-kmeans-19
+Figure K4. EV share within each group
+
+### analysis-kmeans-20
+4. Exceptions
+
+### analysis-kmeans-21
+Alaska is the most useful exception. Its gasoline price is among the highest of all states (about $5.07 per gallon), but it has few chargers (0.27 per 1,000 people) and a low EV share. This suggests that expensive gasoline alone may not be enough. Florida and Arizona also have higher EV shares (about 1.4%) than most of the first group, while Maine is low for the second (0.60%).
+
+### analysis-kmeans-22
+5. Limitations
+
+### analysis-kmeans-23
+These results should be read with care. The third group has only three states, the choice of three groups involves judgement, and the data are mainly from one year. Chargers may encourage EV adoption, but they may also be built where EVs are already common, so these patterns do not show cause and effect.
+
+### analysis-kmeans-24
+[See the full K-means code](#code-kmeans)

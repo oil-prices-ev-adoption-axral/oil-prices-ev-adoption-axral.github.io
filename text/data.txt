@@ -1,0 +1,95 @@
+<!-- version ea87bb61. Please keep this line. 请保留这一行。 -->
+
+# Data
+
+Change the words under a label. Keep the lines that start with ###. 只改标签下面的文字，不要改 ### 开头的行。
+
+### data-01
+Data Presentation
+
+### data-02
+EV adoption over time and by state
+
+### data-03
+Descriptive statistics for the main variables
+
+### data-04
+Figure 1. Registered EVs in the US (millions)
+
+### data-05
+Figure 1 shows that EV stock increased from approximately 570,000 in 2018 to 1.45 million in 2021, reaching around 4.5 million in 2024. The 2025 reference value is approximately 5.7 million. The curve becomes noticeably steeper after 2021, indicating faster growth.
+
+### data-06
+Figure 2. EV share 2024 (%): bottom and top 10 states
+
+### data-07
+Change the year or show every state. Click a state to follow it through the site.
+
+### data-08
+Figure 2 shows that California had the highest EV share in 2024, at approximately 4.1%, followed by Washington, D.C. (about 3.3%) and Washington State (about 2.8%). North Dakota and Mississippi both had shares below 0.2%. The large gap between the top and bottom ten states highlights substantial regional differences in EV adoption.
+
+### data-09
+Figure 3. Average gasoline price by region ($ per gallon)
+
+### data-10
+Figure 4. Average EV share by region (%)
+
+### data-11
+Figure 3 shows similar gasoline price trends across the four regions: prices fell to a low in 2020, peaked in 2022, and then declined. The West consistently had the highest prices, reaching approximately $4.50 per gallon in 2022, compared with around $3.70 in the South. Most of these common fluctuations are absorbed by the year fixed effects. Figure 4 shows that EV share rose in all four regions from 2018 to 2024, with the West consistently highest and the Midwest lowest.
+
+### data-12
+Maps of EV adoption
+
+### data-13
+Figure S1a. EV adoption in the contiguous United States, 2024
+
+### data-14
+Figure S1b. EV adoption in Alaska and Hawaii, 2024
+
+### data-15
+Figures S1a and S1b show the geographical distribution of EV adoption in 2024. California has the highest EV share (4.10%), followed by Washington, D.C. (3.28%), Washington State (2.80%) and Hawaii (2.77%). Nevada (2.52%) and Colorado (2.31%) also record relatively high adoption. The Pacific Coast and parts of the Northeast generally have higher EV shares, while many states in the Great Plains, Midwest and South have lower shares. The separate maps of Alaska (0.60%) and Hawaii (2.77%) show that adoption varies considerably even among non-contiguous states.
+
+### data-16
+Figure S2. Spatial distribution of EV adoption, 2018, 2021 and 2024
+
+### data-17
+Point at a state in one map to see its value in all three years.
+
+### data-18
+Figure S2 compares EV shares in the contiguous United States in 2018, 2021 and 2024. All three maps use the same colour scale, so the transition from lighter to darker shades reflects an actual increase rather than a change in the legend. Adoption increased across the country, but the largest concentrations remained in western states and parts of the Northeast.
+
+### data-19
+Figure S3. Change in EV adoption, 2018–2024 (percentage points)
+
+### data-20
+Figure S3 maps the change in EV share between 2018 and 2024 for the contiguous United States. Across all 51 regions, including Alaska and Hawaii, EV shares increased by an unweighted mean of 1.00 percentage point. California recorded the largest increase (3.26 percentage points), followed by Washington, D.C. (2.95), Washington State (2.35) and Nevada (2.30). Even the smallest regional increase was approximately 0.15 percentage points. This suggests that growth was widespread but geographically uneven.
+
+### data-21
+Gasoline and electricity prices, income and charging
+
+### data-22
+Figure 5. Gas price change (%) and EV share (%)
+
+### data-23
+Choose a year to bring its states forward.
+
+### data-24
+Figure 5 shows that observations cluster by year. Gasoline prices generally fell in 2020 and rose sharply in 2021 and 2022. Prices declined again in 2023 and 2024, while many states still recorded relatively high EV shares. The raw scatterplot shows no clear linear relationship.
+
+### data-25
+Figure 6. Household income (2023 ACS) and EV share (2024)
+
+### data-26
+Figure 7. Charging ports per 1,000 people (current snapshot) and EV share (2024)
+
+### data-27
+Figure 6 shows that states with higher incomes generally have higher EV shares. However, observations are more dispersed at higher income levels, and the confidence intervals, shown by the shaded areas, are also wider. Figure 7 shows a similar positive relationship. Most states have fewer than one public charging port per 1,000 people, and the states with the highest charging density do not necessarily have the highest EV shares. Since EV adoption may also drive the expansion of charging infrastructure, this figure does not establish the direction of causality. Income data are taken from the 2019–2023 ACS 5-year estimates and are compared with 2024 EV shares.
+
+### data-28
+Figure 8. Correlation matrix
+
+### data-29
+Figure 8 shows that EV share has correlation coefficients of 0.58 with gasoline price, 0.51 with charging density, 0.47 with electricity prices, and 0.50 with income. Its correlation with gasoline price changes is much weaker, at -0.10. Income and charging density are also positively correlated, with a coefficient of 0.63, indicating a strong association between the two.
+
+### data-30
+In 2024, states with above median gasoline prices had a higher average EV share than other states (1.43% vs. 0.86%), and t-test shows that this difference is statistically significant (t = 2.40, p = 0.022). This simple comparison does not control for other state differences.

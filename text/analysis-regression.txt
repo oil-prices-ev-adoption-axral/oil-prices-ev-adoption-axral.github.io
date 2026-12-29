@@ -1,0 +1,62 @@
+<!-- version ea87bb61. Please keep this line. 请保留这一行。 -->
+
+# Regression (Xiaoyu)
+
+Change the words under a label. Keep the lines that start with ###. 只改标签下面的文字，不要改 ### 开头的行。
+
+### analysis-regression-01
+Fixed-effects regression
+
+### analysis-regression-02
+Main and interaction models
+
+### analysis-regression-03
+Regression results
+
+### analysis-regression-04
+log(EVShare) = 0.0076 × GasPriceChange − 0.0234 × ElectricityPrice − 0.0006 × GasPriceChange × HighIncome + 0.0001 × GasPriceChange × HighCharging + StateFE + YearFE
+
+### analysis-regression-05
+The regression results table shows that, in the main model, a 1-percentage-point increase in gasoline price changes is associated with an approximately 0.77% higher EV share (95% confidence interval: 0.33% to 1.22%), significant at 1% level. A 1-cent/kWh increase in electricity prices is associated with an approximately 2.3% lower EV share, but this is not significant at the 5% level. Neither interaction term is statistically significant, providing no clear evidence that the relationship between gasoline price changes and EV share differs between high-income and lower-income states, or between states with high and low charging density. After excluding California, the gasoline price coefficient remains positive and significant (0.0067). However, in the model using EV share in levels rather than logs, the gasoline price coefficient becomes negative and insignificant (-0.0057), while the electricity price coefficient becomes positive. This suggests that the results are sensitive to how EV share is measured.
+
+### analysis-regression-06
+What the main coefficient means
+
+### analysis-regression-07
+Move the slider to change how much faster gasoline prices grow in one state than in others in the same year.
+
+### analysis-regression-08
+Figure 9. Main result after fixed effects
+
+### analysis-regression-09
+Figure 9 shows the remaining variation after removing the effects of electricity prices and fixed effects. The fitted line slopes upward, consistent with the positive coefficient in the main model, although the points are widely scattered. After removing state and year fixed effects, only about 1.7% of the variance in gasoline price changes remains, limiting the information available to identify the relationship.
+
+### analysis-regression-10
+Figures 10 and 11. Residual checks
+
+### analysis-regression-11
+In Figure 10, the residuals are generally distributed around zero, with a slight negative bias at both ends of the fitted values. This suggests that the model is broadly adequate, but it tends to overpredict EV shares when fitted values are very low or very high. In Figure 11, the middle of the Q-Q plot closely follows the reference line, while the tails deviate from it, indicating that the residuals do not fully follow a normal distribution.
+
+### analysis-regression-12
+Regional heterogeneity
+
+### analysis-regression-13
+Figure 12. Gas price change coefficient by region
+
+### analysis-regression-14
+In Figure 12, the coefficients for the Northeast, Midwest, South, and West are 0.0082, 0.0081, 0.0088, and 0.0097, respectively. None of the confidence intervals crosses zero, indicating that all coefficients are statistically significant at the 5% level and that the positive relationships in these regions are unlikely to be due to random variation alone.
+
+### analysis-regression-15
+Although the intervals overlap, a Wald test rejects the hypothesis that the four coefficients are equal (F = 3.30, p = 0.028). The West has the largest estimated coefficient, although the differences between regions are small and this joint test does not show which pairs of regions differ.
+
+### analysis-regression-16
+Robustness checks
+
+### analysis-regression-17
+Figure 13. Gas price change coefficient across models
+
+### analysis-regression-18
+In Figure 13, the gasoline price coefficients are positive in the main model, interaction models, and model excluding California. The coefficient remains positive at 0.0067 after excluding California. The level-based model using the original EV share is not included in the figure because its coefficient is measured on a different scale. The regression table shows that its coefficient is -0.0057 and statistically insignificant. Therefore, the positive relationship is not driven solely by California, but it is sensitive to the specification of the dependent variable and cannot be interpreted as causal.
+
+### analysis-regression-19
+[See the full regression code](#code-regression)

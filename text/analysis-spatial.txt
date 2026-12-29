@@ -1,0 +1,71 @@
+<!-- version ea87bb61. Please keep this line. 请保留这一行。 -->
+
+# Spatial (Ruiqi)
+
+Change the words under a label. Keep the lines that start with ###. 只改标签下面的文字，不要改 ### 开头的行。
+
+### analysis-spatial-01
+Spatial analysis
+
+### analysis-spatial-02
+Do neighbouring states look alike?
+
+### analysis-spatial-03
+Figure S4. Spatial correlation of EV adoption, 2024
+
+### analysis-spatial-04
+Click a dot or a state to see its neighbours.
+
+### analysis-spatial-05
+Figure S4 shows a positive relationship between regional EV shares and the average EV shares of contiguous neighbours in 2024 (r = 0.614, n = 49). Dashed lines mark the respective sample means (1.12% and 1.06%). The upper-right and lower-left quadrants contain 15 High–High and 23 Low–Low regions, respectively (Table S1). California, Washington and Oregon exhibit High–High patterns, whereas many central and southern states are Low–Low. The five High–Low and six Low–High regions show that neighbouring adoption alone does not fully explain regional differences. Colorado and Florida have relatively high adoption despite lower neighbouring averages; Idaho and New Mexico have relatively low shares despite higher neighbouring averages. These are descriptive groups rather than statistically significant local clusters.
+
+### analysis-spatial-06
+Table S1. Descriptive spatial groups, 2024 (49 regions)
+
+### analysis-spatial-07
+High–High
+
+### analysis-spatial-08
+California, Washington, Oregon
+
+### analysis-spatial-09
+High–Low
+
+### analysis-spatial-10
+Colorado, Florida, Texas
+
+### analysis-spatial-11
+Low–High
+
+### analysis-spatial-12
+Idaho, New Mexico, Pennsylvania
+
+### analysis-spatial-13
+Low–Low
+
+### analysis-spatial-14
+Mississippi, North Dakota, Alabama
+
+### analysis-spatial-15
+Permutation test
+
+### analysis-spatial-16
+Figure S5. Permutation test for spatial autocorrelation, 2024
+
+### analysis-spatial-17
+Shuffle the map to see what the test does: EV shares are dealt out to random states, and the correlation is measured again.
+
+### analysis-spatial-18
+Figure S5 presents the permutation test. The observed coefficient of 0.614 is greater than all 999 permuted coefficients (one-sided p = 0.001), providing evidence of positive spatial association. After removing California from the region set and all neighbour calculations, the coefficient falls to 0.551 (n = 48), with a repeated permutation test yielding p = 0.001. The association is therefore not attributable solely to California's high EV share.
+
+### analysis-spatial-19
+Spatial correlation over time
+
+### analysis-spatial-20
+Figure S6. Spatial correlation of EV adoption, 2018–2024
+
+### analysis-spatial-21
+Figure S6 shows the annual spatial correlation. It rises from 0.599 in 2018 to a peak of 0.664 in 2020, before declining to 0.614 in 2024. Spatial association remains positive throughout. The descriptive decline after 2020 suggests a modest weakening of neighbouring similarity, although differences between years have not been tested for statistical significance. These results complement the fixed-effects regression by documenting spatial association in EV adoption. They do not establish that adoption in one state causes adoption in another: common regional policies, infrastructure, income and other shared characteristics could produce similar patterns. The analysis is also sensitive to the definition of neighbours, which treats all touching regions equally and excludes isolated states from the correlation.
+
+### analysis-spatial-22
+[See the full spatial analysis code](#code-spatial)

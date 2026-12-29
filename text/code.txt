@@ -1,0 +1,167 @@
+<!-- version ea87bb61. Please keep this line. 请保留这一行。 -->
+
+# Code
+
+Change the words under a label. Keep the lines that start with ###. 只改标签下面的文字，不要改 ### 开头的行。
+
+### code-01
+Code and data
+
+### code-02
+How the code is organised
+
+### code-03
+All the results on this site were produced in Python. The code is in three notebooks, one for each method. Every figure also has a Code tab, which shows the lines that produced it.
+
+### code-04
+Spatial analysis
+
+### code-05
+Maps EV share, compares each state with its neighbours and tests whether the pattern could be random.
+
+### code-06
+Written by
+
+### code-07
+Figures S1a to S6 and Table S1
+
+### code-08
+NumPy, pandas, GeoPandas and Matplotlib
+
+### code-09
+K-means clustering
+
+### code-10
+Groups the states by gasoline price, electricity price, income and charging, then compares EV share between the groups.
+
+### code-11
+Written by
+
+### code-12
+Figures K1 to K4
+
+### code-13
+NumPy, pandas, scikit-learn, Matplotlib and Plotly
+
+### code-14
+Regression
+
+### code-15
+Fits the fixed-effects models of gasoline price change and electricity price, with interactions and robustness checks.
+
+### code-16
+Written by
+
+### code-17
+Figures 1 to 13 and both tables
+
+### code-18
+NumPy, pandas, statsmodels, SciPy, seaborn and Matplotlib
+
+### code-19
+The interactive charts redraw the same results in the browser with JavaScript. The Python originals are the figures from these notebooks.
+
+### code-20
+Data files
+
+### code-21
+These are the files that the notebooks read. To run a notebook in Colab, upload the files it needs and choose Run all.
+
+### code-22
+Original source
+
+### code-23
+Copy used here
+
+### code-24
+Download from the source
+
+### code-25
+Spatial analysis notebook
+
+### code-26
+Maps EV share, compares each state with its neighbours and tests whether the pattern could be random. [Read the method](#spatial-method).
+
+### code-27
+[See the result: Figure S1a](#fig-s1)
+
+### code-28
+[See the result: Figure S1b](#fig-s1)
+
+### code-29
+[See the result: Figure S2](#fig-s2)
+
+### code-30
+[See the result: Figure S3](#fig-s3)
+
+### code-31
+[See the result: Figure S5](#fig-s5)
+
+### code-32
+[See the result: Figure S4](#fig-s4)
+
+### code-33
+[See the result: Table S1](#spatial-neighbours)
+
+### code-34
+[See the result: Figure S6](#fig-s6)
+
+### code-35
+K-means notebook
+
+### code-36
+Groups the states by gasoline price, electricity price, income and charging, then compares EV share between the groups. [Read the method](#kmeans-method).
+
+### code-37
+[See the result: Figure K1](#fig-k1)
+
+### code-38
+[See the result: Figure K2](#fig-k2)
+
+### code-39
+[See the result: Figure K3](#fig-k3)
+
+### code-40
+[See the result: Figure K4](#fig-k4)
+
+### code-41
+Regression notebook
+
+### code-42
+Fits the fixed-effects models of gasoline price change and electricity price, with interactions and robustness checks. [Read the method](#regression-method).
+
+### code-43
+[See the result: Figure 1](#fig-f1)
+
+### code-44
+[See the result: Descriptive statistics](#fig-t1)
+
+### code-45
+[See the result: Figure 2](#fig-f2)
+
+### code-46
+[See the result: Figures 3 and 4](#fig-f3)
+
+### code-47
+[See the result: Figure 5](#fig-f5)
+
+### code-48
+[See the result: Figures 6 and 7](#fig-f6)
+
+### code-49
+[See the result: Figure 8](#fig-f8)
+
+### code-50
+[See the result: Regression results](#fig-t2)
+
+### code-51
+[See the result: Figure 9](#fig-f9)
+
+### code-52
+[See the result: Figures 10 and 11](#fig-f10)
+
+### code-53
+[See the result: Figure 12](#fig-f12)
+
+### code-54
+[See the result: Figure 13](#fig-f13)

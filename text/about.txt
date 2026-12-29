@@ -1,0 +1,29 @@
+<!-- version ea87bb61. Please keep this line. 请保留这一行。 -->
+
+# About
+
+Change the words under a label. Keep the lines that start with ###. 只改标签下面的文字，不要改 ### 开头的行。
+
+### about-01
+About us
+
+### about-02
+Group AXRAL
+
+### about-03
+We are five students on BASC0005 Quantitative Methods 2 at University College London.
+
+### about-04
+Introduction, hypotheses and literature review
+
+### about-05
+Data collection and spatial analysis
+
+### about-06
+K-means clustering
+
+### about-07
+Fixed-effects regression
+
+### about-08
+Limitations, conclusion and website
