@@ -16,6 +16,6 @@ Read it at https://oil-prices-ev-adoption-axral.github.io/
 To run a notebook, put the files it needs from `data/` in the same folder.
 
 - The spatial notebook also needs `cb_2024_us_state_20m.zip` from the US Census Bureau (Cartographic Boundary Files).
-- The regression notebook also reads `ev_registrations_2025_reference.csv`, which supplies only the 2025 point in Figure 1. It is not included here.
+- `ev_registrations_2025_reference.csv` supplies only the 2025 point in Figure 1. The regression models use 2018 to 2024.
 
 The sources of the data are listed in the Bibliography on the website.
