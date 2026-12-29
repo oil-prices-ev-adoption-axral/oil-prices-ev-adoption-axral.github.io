@@ -51,7 +51,7 @@ function usmap(o){ // o.fill(code) o.tip(code)
 }
 const rampKey=(a,b,u,mid)=>`<div class="ramp"><span>${a}</span><i></i><span>${b}</span><span>${u}</span></div>`;
 const seg=(id,items,cur)=>`<div class="seg" role="group" data-seg="${id}">${items.map(([v,t])=>`<button type="button" data-v="${v}" aria-pressed="${v==cur}">${t}</button>`).join('')}</div>`;
-const S={f2y:6,f2m:'ends',f5:'all',k2:-1,m3:0,c1:10,fac:'gas',s5:null,play:0};   // view state of each figure
+const S={f2y:6,f2m:'ends',f5:'all',k2:-1,m3:0,c1:10,fac:'inc',mod:'inc',s5:null,play:0};   // view state of each figure
 
 /* ---------- the figures ---------- */
 const evTip=(c,y=6)=>[ST[c].n,`EV share ${Y[y]}: ${f2(ST[c].ev[y])}%`];
@@ -62,7 +62,10 @@ const FAC={gas:{x:[2.6,4.8],xl:'Gasoline price, 2024 (dollars per gallon)',v:c=>
  inc:{x:[52000,110000],xl:'Median household income, 2019–2023',v:c=>ST[c].inc,f:v=>'$'+v.toLocaleString('en-US'),fx:v=>'$'+v/1000+'k',names:['CA','DC','WA','NV','ND']},
  ports:{x:[0,2.3],xl:'Public charging ports per 1,000 people, November 2026',v:c=>ST[c].ports,f:v=>f2(v)+' per 1,000 people',fx:v=>v,names:['CA','DC','WA','HI','VT']},
  loc:{x:[0,2.7],xl:'Average EV share of neighbouring states, 2024 (%)',v:nbMean,f:v=>f2(v)+'% in neighbouring states',fx:v=>v,names:['CA','DC','WA','CO'],only:c=>D.nb[c]}};
+const CAR='M4 28C2 20 6 17 14 16L24 5C26 3 29 2 32 2H54C58 2 61 3 64 6L73 15C82 16 86 19 86 25V29C86 31 85 32 83 32H8C5 32 4 31 4 28Z';
 const FIG={
+mod(el){const k=S.mod,M=D.mod,mx=18,b=M.none.rows[0],L=[{...b,n:'All states',me:1},...(k==='none'?[]:M[k].rows)],pc=v=>(v/mx*100).toFixed(2)+'%';
+  el.innerHTML=`<div class="lanes" style="--ref:${pc(b.v)}">${L.map(r=>`<div class="ln${r.me?' me':''}"${tip([r.n,f1(r.v)+'% higher EV share','95% interval '+f1(r.lo)+'% to '+f1(r.hi)+'%'])}><span><b>${r.n}</b><small>${r.me?'No condition':r.k+' of 51'}</small></span><div class="tk"><i style="left:${pc(r.lo)};width:${pc(r.hi-r.lo)}"></i><u style="left:${pc(r.v)}"><svg viewBox="0 0 88 38" aria-hidden="true"><path fill="currentColor" d="${CAR}"/><path fill="#101619" d="M22 16L30 7H42V16Z M46 7H55L64 16H46Z"/><circle cx="22" cy="31" r="7" fill="#0b1011" stroke="#cfd9d6" stroke-width="2.5"/><circle cx="68" cy="31" r="7" fill="#0b1011" stroke="#cfd9d6" stroke-width="2.5"/></svg><strong>${f1(r.v)}%</strong></u></div></div>`).join('')}<div class="ln ax"><span></span><div class="tk">${[0,5,10,15].map(v=>`<s style="left:${pc(v)}">${v}%</s>`).join('')}</div></div></div>`},
 fac(el){const k=S.fac,F=FAC[k];scatter(el,{h:Math.min(430,Math.max(320,el.clientWidth*.62)),r:6,x:F.x,y:[-.1,4.4],yt:[0,1,2,3,4],xl:el.clientWidth<430?F.xl.replace(/ \(.*|, .*/,''):F.xl,yl:'EV share, 2024 (%)',fx:F.fx,names:el.clientWidth<430?F.names.filter(c=>c!=='HI'&&c!=='NV'):F.names,al:F.xl+' and EV share',pts:CODES.filter(F.only||(()=>true)).map(c=>({x:F.v(c),y:ST[c].ev[6],s:c,n:ST[c].n,c:'var(--ev)',t:[ST[c].n,F.f(F.v(c)),`EV share 2024: ${f2(ST[c].ev[6])}%`]}))})},
 t1(el){const n=['EV share (%)','Gasoline price ($ per gallon)','Gasoline price change (%)','Electricity price (cents per kWh)'],h=['Observations','Mean','Std. dev.','Minimum','25%','Median','75%','Maximum'];
   el.innerHTML=`<table class="num"><thead><tr><th>Variable</th>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${D.desc.map((r,i)=>`<tr><td>${n[i]}</td>${r.map((v,j)=>`<td>${j?sg(v,2):v}</td>`).join('')}</tr>`).join('')}</tbody></table>`},
@@ -198,6 +201,7 @@ const carsRO=new ResizeObserver(()=>$('#cars').clientWidth&&cars());carsRO.obser
 document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
   if(b=q('[data-mode]')){const f=q('.fig'),p=b.dataset.mode==='p';$$('[data-mode]',f).forEach(x=>x.setAttribute('aria-pressed',x===b));$('.live',f).hidden=p;$('.orig',f).hidden=!p;return}
   if(b=q('[data-seg] button')){const k=q('[data-seg]').dataset.seg,v=b.dataset.v;S[k]=isNaN(v)?v:+v;const c=q('.chart');draw(c);$(`[data-seg="${k}"] [data-v="${v}"]`,c)?.focus({preventScroll:true});return}
+  if(b=q('[data-mod]')){S.mod=b.dataset.mod;$$('[data-mod]').forEach(x=>x.setAttribute('aria-pressed',x===b));$$('[data-mp]').forEach(x=>x.hidden=x.dataset.mp!==S.mod);return redraw('mod')}
   if(b=q('[data-fac]')){S.fac=b.dataset.fac;$$('[data-fac]').forEach(x=>x.setAttribute('aria-pressed',x===b));$$('[data-fp]').forEach(x=>x.hidden=x.dataset.fp!==S.fac);return redraw('fac')}
   if(b=q('[data-k2]')){S.k2=S.k2===+b.dataset.k2?-1:+b.dataset.k2;return redraw('k2')}
   if(b=q('[data-m]')){metric=b.dataset.m;explorer();return $(`[data-m="${metric}"]`).focus({preventScroll:true})}
