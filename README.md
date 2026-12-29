@@ -19,3 +19,11 @@ To run a notebook, put the files it needs from `data/` in the same folder.
 - `ev_registrations_2025_reference.csv` supplies only the 2025 point in Figure 1. The regression models use 2018 to 2024.
 
 The sources of the data are listed in the Bibliography on the website.
+
+## Editing the text (group members)
+
+1. Open https://oil-prices-ev-adoption-axral.github.io/edit/ and click any text to change it.
+2. Press Save. The new text is copied and the right file in `text/` opens here.
+3. Select all, paste, and press Commit changes. The website updates in one or two minutes.
+
+Only people with write access to this repository can commit. Every version is kept under History, so a change can be undone.
