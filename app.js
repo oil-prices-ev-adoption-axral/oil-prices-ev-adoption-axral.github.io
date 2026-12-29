@@ -199,13 +199,16 @@ const carsRO=new ResizeObserver(()=>$('#cars').clientWidth&&cars());carsRO.obser
 
 /* ---------- clicks, tips, pages ---------- */
 document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
-  if(b=q('[data-mode]')){const f=q('.fig'),p=b.dataset.mode==='p';$$('[data-mode]',f).forEach(x=>x.setAttribute('aria-pressed',x===b));$('.live',f).hidden=p;$('.orig',f).hidden=!p;return}
+  if(b=q('[data-mode]')){const f=q('.fig'),m=b.dataset.mode,s=$('.src',f);$$('[data-mode]',f).forEach(x=>x.setAttribute('aria-pressed',x===b));$('.live',f).hidden=m!=='i';$('.orig',f).hidden=m!=='p';
+    if(s){s.hidden=m!=='c';if(m==='c'&&!$('.pybox',s))s.dataset.cells.split(' ').reverse().forEach(c=>{const n=document.getElementById('cell-'+c).cloneNode(true);n.removeAttribute('id');s.prepend(n)})}return}
   if(b=q('[data-seg] button')){const k=q('[data-seg]').dataset.seg,v=b.dataset.v;S[k]=isNaN(v)?v:+v;const c=q('.chart');draw(c);$(`[data-seg="${k}"] [data-v="${v}"]`,c)?.focus({preventScroll:true});return}
   if(b=q('[data-mod]')){S.mod=b.dataset.mod;$$('[data-mod]').forEach(x=>x.setAttribute('aria-pressed',x===b));$$('[data-mp]').forEach(x=>x.hidden=x.dataset.mp!==S.mod);return redraw('mod')}
   if(b=q('[data-fac]')){S.fac=b.dataset.fac;$$('[data-fac]').forEach(x=>x.setAttribute('aria-pressed',x===b));$$('[data-fp]').forEach(x=>x.hidden=x.dataset.fp!==S.fac);return redraw('fac')}
   if(b=q('[data-k2]')){S.k2=S.k2===+b.dataset.k2?-1:+b.dataset.k2;return redraw('k2')}
   if(b=q('[data-m]')){metric=b.dataset.m;explorer();return $(`[data-m="${metric}"]`).focus({preventScroll:true})}
   if(b=q('[data-do]')){const a=b.dataset.do;
+    if(a==='openall'){const L=$$('.step',q('section')),o=L.some(d=>!d.open);L.forEach(d=>d.open=o);b.firstChild.data=o?'Close all steps':'Open all steps';return}
+    if(a==='copy'){const c=$('code',q('.pybox')),say=t=>{b.firstChild.data=t;setTimeout(()=>b.firstChild.data='Copy',1600)},pick=()=>{getSelection().selectAllChildren(c);say('Selected')};try{navigator.clipboard.writeText(c.textContent).then(()=>say('Copied'),pick)}catch{pick()}return}
     if(a==='kstep'){kmStep();redraw('m2');$('[data-do=kstep]')?.focus({preventScroll:true})} if(a==='kreset'){S.km=null;redraw('m2')}
     if(a==='shuffle'){const L=Object.keys(D.nb),v=L.map(c=>ST[c].ev[6]);for(let i=v.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[v[i],v[j]]=[v[j],v[i]]}const o={};L.forEach((c,i)=>o[c]=v[i]);const n=L.map(c=>D.nb[c].reduce((s,k)=>s+o[k],0)/D.nb[c].length),m=a=>a.reduce((s,x)=>s+x,0)/a.length,mv=m(v),mn=m(n);let sxy=0,sx=0,sy=0;v.forEach((x,i)=>{sxy+=(x-mv)*(n[i]-mn);sx+=(x-mv)**2;sy+=(n[i]-mn)**2});S.shuf={v:o,r:sxy/Math.sqrt(sx*sy)};S.s5n=999;clearInterval(S.play);redraw('s5')}
     if(a==='real'){S.shuf=null;S.s5n=999;clearInterval(S.play);redraw('s5')}
@@ -229,6 +232,7 @@ function route(){const h=location.hash.slice(1)||'home',sec=document.getElementB
     if(v.dataset.view==='home'){scene(T)}else{stop();scene(+v.dataset.t)}
     $$('.menu a').forEach(a=>{const on=a.hash==='#'+v.dataset.view;on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});$$('.menu>li').forEach(li=>li.classList.toggle('on',!!$('[aria-current]',li)))}
   if(ch) $$('.chart',v).forEach(e=>{const w=Math.round(e.clientWidth);if(w&&wide.get(e)!==w){wide.set(e,w);draw(e)}});
+  if(sec?.matches('details'))sec.open=true;
   const into=sec&&v.contains(sec)&&!sec.classList.contains('view')&&sec.id!=='hero';
   if(into){sec.scrollIntoView();requestAnimationFrame(()=>requestAnimationFrame(()=>sec.scrollIntoView()))}else{scrollTo(0,0);if(ch&&location.hash)$('h1',v)?.focus({preventScroll:true})}prog()}
 addEventListener('hashchange',route);
